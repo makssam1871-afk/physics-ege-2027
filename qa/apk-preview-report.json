@@ -1,0 +1,16 @@
+{
+  "package": "ru.physics.ege2027.preview",
+  "version": "2027.2.2",
+  "versionCode": 18,
+  "webFilesExact": 6,
+  "minSdk": 26,
+  "targetSdk": 34,
+  "zipAligned": true,
+  "internetPermission": false,
+  "nativeRuntimeTested": false,
+  "signatures": [
+    "v2",
+    "v3"
+  ],
+  "sha256": "b4dbaed01b450c2b3a0fd20efbbc154be6bf6bc3622eb4b4ac94c7611b0b11d4"
+}

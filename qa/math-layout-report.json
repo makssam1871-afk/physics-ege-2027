@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "version": "0.6.2",
+  "formulaOccurrences": 3269,
+  "sourceStrings": 1746,
+  "referenceCards": 36,
+  "referenceWidths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "layoutStates": 160,
+  "longFormulaScrollWidths": 3,
+  "archimedesClipboard": "Основное соотношение: F_A=ρ_средыgV_погр",
+  "partialFormulaCopiedAtomically": true,
+  "oneVisualTree": true,
+  "accessibleLabels": true,
+  "errors": [],
+  "failedRequests": [],
+  "nativeAndroidRuntimeTested": false
+}

@@ -1,0 +1,16 @@
+=== ПРОВЕРКИ «ФИЗИКА ЕГЭ · 2027.2» (18.12.2026) ===
+node build-web.cjs: OK (web/app.js = 1.6 MB)
+node --test tests/bank-2027.test.mjs: 4/4 PASS
+node --test tests/bank-integrity.test.mjs: PASS (118 variants)
+node --test tests/exam-selfcheck.test.mjs: PASS
+node --test tests/generators.test.mjs: PASS (35 generators x 600 seeds = 21000 tasks)
+node --test tests/storage.test.mjs: PASS
+node qa-answers.mjs: ANSWERS PASS 273
+node qa-science.mjs: SCIENCE PASS (118 final answers, 242 steps, 63 model solutions)
+node qa-dynamics.mjs: DYNAMICS PASS 17733
+python scripts/validate-bank.py: PASS (59 main + 59 twin = 118 cards, 26 inline SVGs, 0 raster media)
+python scripts/qa-vector-facts.py: VECTOR FACTS PASS (10 checks across 26 inline SVGs)
+sha256sum -c docs/FIPI-SHA256.txt: 5/5 PDF OK
+PREVIEW=1 bash build-apk.sh (android-34, versionCode=16, versionName=2027.2.0): OK (APK v2+v3 verified)
+python scripts/verify-apk.py: OK
+Не выполнялось: Chromium UI-наборы на устройстве, установка APK на физическое устройство.

@@ -1,0 +1,251 @@
+{
+  "passed": true,
+  "version": "0.6.2",
+  "practices": 28,
+  "touchHandles": 32,
+  "noJumpOnOffCenterGrab": true,
+  "continuousPreviewSamples": [
+    4.0952,
+    4.1904,
+    4.2856,
+    4.3808,
+    4.476,
+    4.5712
+  ],
+  "snapOnRelease": true,
+  "noScrollDuringDrag": true,
+  "scrollOutsideDiagram": true,
+  "cancelAndRegrab": true,
+  "secondFingerIgnored": true,
+  "svgCaptureFallback": true,
+  "runningLcGrabNoJump": true,
+  "blurAndUnmountCleanup": true,
+  "releaseOutsideDiagram": true,
+  "errors": [],
+  "handles": [
+    {
+      "key": "trig",
+      "label": "Повернуть вектор",
+      "noJump": true,
+      "preview": "36.2971",
+      "final": "36"
+    },
+    {
+      "key": "vectors",
+      "label": "Конец вектора",
+      "noJump": true,
+      "preview": "3.2917;2.0417",
+      "final": "3;2"
+    },
+    {
+      "key": "equations",
+      "label": "Время на шкале",
+      "noJump": true,
+      "preview": "2.3259",
+      "final": "2"
+    },
+    {
+      "key": "units",
+      "label": "Приставка на шкале",
+      "noJump": true,
+      "preview": "3",
+      "final": "3"
+    },
+    {
+      "key": "motion-graph",
+      "label": "Начальная скорость — ручка",
+      "noJump": true,
+      "preview": "2.7679",
+      "final": "3"
+    },
+    {
+      "key": "motion-graph",
+      "label": "Ускорение — ручка",
+      "noJump": true,
+      "preview": "1.7679",
+      "final": "2"
+    },
+    {
+      "key": "newton",
+      "label": "Сила вправо — ручка",
+      "noJump": true,
+      "preview": "12.8395",
+      "final": "13"
+    },
+    {
+      "key": "newton",
+      "label": "Сила влево — ручка",
+      "noJump": true,
+      "preview": "0",
+      "final": "0"
+    },
+    {
+      "key": "seesaw",
+      "label": "Положение правого груза",
+      "noJump": true,
+      "preview": "3.2665",
+      "final": "3"
+    },
+    {
+      "key": "balance",
+      "label": "Передвинуть опору",
+      "noJump": true,
+      "preview": "4.2917",
+      "final": "4.5"
+    },
+    {
+      "key": "lever-arm",
+      "label": "Повернуть силу",
+      "noJump": true,
+      "preview": "75.5866",
+      "final": "75"
+    },
+    {
+      "key": "conservation",
+      "label": "Высота тележки",
+      "noJump": true,
+      "preview": "1.1401",
+      "final": "1.1"
+    },
+    {
+      "key": "pendulum",
+      "label": "Положение шарика",
+      "noJump": true,
+      "preview": "32.5972",
+      "final": "32.6"
+    },
+    {
+      "key": "gas-piston",
+      "label": "Поршень — объём",
+      "noJump": true,
+      "preview": "5.4803",
+      "final": "5.5"
+    },
+    {
+      "key": "gas-piston",
+      "label": "Температура — ручка",
+      "noJump": true,
+      "preview": "382.1188",
+      "final": "400"
+    },
+    {
+      "key": "first-law",
+      "label": "Поршень — изменение объёма",
+      "noJump": true,
+      "preview": "1.4063",
+      "final": "1.5"
+    },
+    {
+      "key": "coulomb",
+      "label": "Расстояние между зарядами",
+      "noJump": true,
+      "preview": "3.875",
+      "final": "4"
+    },
+    {
+      "key": "circuit",
+      "label": "Контакт сопротивления",
+      "noJump": true,
+      "preview": "11.4796",
+      "final": "11"
+    },
+    {
+      "key": "lorentz",
+      "label": "Направление скорости — ручка",
+      "noJump": true,
+      "preview": "57.2304",
+      "final": "90"
+    },
+    {
+      "key": "induction",
+      "label": "Конечное поле — ручка",
+      "noJump": true,
+      "preview": "0.5275",
+      "final": "0.5"
+    },
+    {
+      "key": "lc-circuit",
+      "label": "Курсор времени",
+      "noJump": true,
+      "preview": "0.2194",
+      "final": "0.25"
+    },
+    {
+      "key": "lens",
+      "label": "Предмет на оптической оси",
+      "noJump": true,
+      "preview": "10",
+      "final": "10"
+    },
+    {
+      "key": "quantum",
+      "label": "Энергия падающего света",
+      "noJump": true,
+      "preview": "4.7381",
+      "final": "4.5"
+    },
+    {
+      "key": "quantum",
+      "label": "Интенсивность света",
+      "noJump": true,
+      "preview": "3.3905",
+      "final": "3"
+    },
+    {
+      "key": "scale",
+      "label": "Кольцо динамометра",
+      "noJump": true,
+      "preview": "5.4278",
+      "final": "5"
+    },
+    {
+      "key": "buoyancy-bench",
+      "label": "Погружение тела",
+      "noJump": true,
+      "preview": "1.6813",
+      "final": "1.5"
+    },
+    {
+      "key": "friction-bench",
+      "label": "Тяга бруска — ручка",
+      "noJump": true,
+      "preview": "14.3128",
+      "final": "14.5"
+    },
+    {
+      "key": "power-bench",
+      "label": "Сопротивление — контакт",
+      "noJump": true,
+      "preview": "13.6436",
+      "final": "14"
+    },
+    {
+      "key": "gas-law-bench",
+      "label": "Поршень — объём V",
+      "noJump": true,
+      "preview": "7.3637",
+      "final": "7.5"
+    },
+    {
+      "key": "pendulum-bench",
+      "label": "Длина нити маятника",
+      "noJump": true,
+      "preview": "0.4321",
+      "final": "0.44"
+    },
+    {
+      "key": "optics-bench",
+      "label": "Положение экрана f",
+      "noJump": true,
+      "preview": "37.1879",
+      "final": "37"
+    },
+    {
+      "key": "photoeffect-bench",
+      "label": "Задерживающее напряжение U",
+      "noJump": true,
+      "preview": "1.4844",
+      "final": "1.5"
+    }
+  ]
+}

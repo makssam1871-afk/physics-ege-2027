@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-12T22:22:31.557Z",
+  "chromium": "/usr/bin/chromium",
+  "results": [
+    {
+      "suite": "qa.cjs",
+      "ok": true,
+      "ms": 28554,
+      "tail": "QA PASS {\"questions\":85,\"steps\":374,\"labs\":28,\"captures\":49,\"rounds\":84}"
+    },
+    {
+      "suite": "qa-exam.cjs",
+      "ok": true,
+      "ms": 3674,
+      "tail": "QA EXAM PASS {\"part1\":27,\"primary\":27,\"test\":68,\"after\":29}"
+    },
+    {
+      "suite": "qa-part2-selfcheck.cjs",
+      "ok": true,
+      "ms": 3600,
+      "tail": "QA PART2 SELFCHECK PASS {\"wizards\":3,\"manual\":3,\"part2\":{\"21\":3,\"22\":1,\"23\":2,\"24\":1,\"25\":3,\"26\":1},\"test\":43}"
+    },
+    {
+      "suite": "qa-generated.cjs",
+      "ok": true,
+      "ms": 5303,
+      "tail": "QA GENERATED PASS {\"lines\":15}"
+    },
+    {
+      "suite": "qa-math.cjs",
+      "ok": true,
+      "ms": 16007,
+      "tail": "MATH QA PASS 3269 160"
+    },
+    {
+      "suite": "qa-illustrations.cjs",
+      "ok": true,
+      "ms": 17551,
+      "tail": "ILLUSTRATIONS PASS 98 18"
+    }
+  ]
+}

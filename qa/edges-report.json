@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": 61,
+  "svgTextOutside": [],
+  "touchDrag": true,
+  "smallCurrentNotZero": true,
+  "essayDraftAndMultiSelectRetained": true,
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "version": "0.6.2",
+  "noHtmlRangeControls": true,
+  "exactInputsInitiallyFolded": true,
+  "directSceneControls": true,
+  "notesCopyFixed": true,
+  "notePersistence": true,
+  "tabStateRetained": true,
+  "errors": []
+}

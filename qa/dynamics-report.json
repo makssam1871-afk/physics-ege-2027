@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "probes": 17733,
+  "nonlinearPendulum": true,
+  "releaseFromRest": true,
+  "amplitudeSpecificEnergyAndPeriod": true,
+  "zeroStable": true,
+  "energyConserved": true,
+  "orbitForceAndVelocityConsistent": true,
+  "kinematics": true
+}

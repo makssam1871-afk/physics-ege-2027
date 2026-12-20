@@ -1,0 +1,8 @@
+.qa-tmp/
+
+node_modules/
+private/
+*.apk
+*.apk.idsig
+android/assets/trainer/
+qa/*.png

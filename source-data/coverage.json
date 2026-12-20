@@ -1,0 +1,145 @@
+[
+  {
+    "topic": "kinematics",
+    "title": "Кинематика",
+    "question_ids": [
+      2701,
+      1001,
+      1013,
+      2711,
+      1101,
+      1102,
+      1032,
+      2714,
+      2715,
+      2716,
+      1041,
+      2717,
+      1042,
+      2718,
+      1801,
+      2719,
+      1901,
+      2720,
+      1051,
+      2721,
+      2102,
+      2272,
+      2501
+    ]
+  },
+  {
+    "topic": "dynamics",
+    "title": "Динамика",
+    "question_ids": [
+      2702,
+      207,
+      2705,
+      27262
+    ]
+  },
+  {
+    "topic": "statics",
+    "title": "Статика",
+    "question_ids": [
+      2704,
+      1010,
+      2706,
+      2722,
+      27263
+    ]
+  },
+  {
+    "topic": "conservation_laws_mechanics",
+    "title": "Законы сохранения",
+    "question_ids": [
+      2703,
+      312,
+      2726
+    ]
+  },
+  {
+    "topic": "mechanical_oscillations_waves",
+    "title": "Колебания и волны",
+    "question_ids": [
+      522
+    ]
+  },
+  {
+    "topic": "molecular_physics",
+    "title": "Молекулярная физика",
+    "question_ids": [
+      2707,
+      728,
+      2709,
+      936,
+      2171,
+      2724,
+      1063
+    ]
+  },
+  {
+    "topic": "thermodynamics",
+    "title": "Термодинамика",
+    "question_ids": [
+      2708,
+      1022,
+      2710,
+      1025,
+      2723,
+      2301,
+      2302
+    ]
+  },
+  {
+    "topic": "electric_field",
+    "title": "Электрическое поле",
+    "question_ids": []
+  },
+  {
+    "topic": "direct_current_laws",
+    "title": "Законы постоянного тока",
+    "question_ids": []
+  },
+  {
+    "topic": "magnetic_field",
+    "title": "Магнитное поле",
+    "question_ids": [
+      2712,
+      1031,
+      1401,
+      1402,
+      2101,
+      1062,
+      2725
+    ]
+  },
+  {
+    "topic": "electromagnetic_induction",
+    "title": "Электромагнитная индукция",
+    "question_ids": []
+  },
+  {
+    "topic": "electromagnetic_oscillations_waves",
+    "title": "Электромагн. колебания и волны",
+    "question_ids": []
+  },
+  {
+    "topic": "optics",
+    "title": "Оптика",
+    "question_ids": [
+      2713,
+      1040
+    ]
+  },
+  {
+    "topic": "quantum_nuclear_physics",
+    "title": "Квантовая и ядерная физика",
+    "question_ids": []
+  },
+  {
+    "topic": "phys_mix_topics",
+    "title": "Задачи на смешанные темы",
+    "question_ids": []
+  }
+]

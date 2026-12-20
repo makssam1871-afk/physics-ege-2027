@@ -1,0 +1,13 @@
+PASS qa.cjs (28.6 s)
+  QA PASS {"questions":85,"steps":374,"labs":28,"captures":49,"rounds":84}
+PASS qa-exam.cjs (3.7 s)
+  QA EXAM PASS {"part1":27,"primary":27,"test":68,"after":29}
+PASS qa-part2-selfcheck.cjs (3.6 s)
+  QA PART2 SELFCHECK PASS {"wizards":3,"manual":3,"part2":{"21":3,"22":1,"23":2,"24":1,"25":3,"26":1},"test":43}
+PASS qa-generated.cjs (5.3 s)
+  QA GENERATED PASS {"lines":15}
+PASS qa-math.cjs (16.0 s)
+  MATH QA PASS 3269 160
+PASS qa-illustrations.cjs (17.6 s)
+  ILLUSTRATIONS PASS 98 18
+UI QA: 6/6 suites passed

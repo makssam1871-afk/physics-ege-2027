@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "version": "2027.2.1",
+  "inline_svg_count": 26,
+  "checks": [
+    "all 26 inline SVGs valid XML with viewBox, zero external/raster tags, zero U+20D7/U+2130/U+0301",
+    "Q#2701: verified SVG labels (−4, 6, 8, м/с)",
+    "Q#2704: verified SVG labels (0,5 кг, 0,2 кг, 15 см)",
+    "Q#2711: verified SVG labels (1 Ом, 2 Ом, 3 Ом, 2,4 В)",
+    "Q#2713: verified SVG labels (70°, 10°)",
+    "Q#2719: verified SVG labels (0–3 В, 3В)",
+    "Q#2721: verified SVG labels (V, A, D, K)",
+    "Q#2723: verified SVG labels (300, 600, 900)",
+    "Q#2725: verified SVG labels (K, L, M, N, B)",
+    "Q#2726: verified SVG labels (A, B, 2mu, α)",
+    "Q#27263: verified SVG labels (l1−Δl, l2+Δl)"
+  ]
+}

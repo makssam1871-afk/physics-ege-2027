@@ -1,0 +1,4886 @@
+[
+  {
+    "id": 2701,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "-5",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " -5 ",
+        "ok": true
+      },
+      {
+        "value": "-5,025",
+        "ok": false
+      },
+      {
+        "value": "-6",
+        "ok": false
+      },
+      {
+        "value": "-4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2701,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "8",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 8 ",
+        "ok": true
+      },
+      {
+        "value": "8,04",
+        "ok": false
+      },
+      {
+        "value": "9,6",
+        "ok": false
+      },
+      {
+        "value": "6,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "150",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 150 ",
+        "ok": true
+      },
+      {
+        "value": "150,75",
+        "ok": false
+      },
+      {
+        "value": "180",
+        "ok": false
+      },
+      {
+        "value": "120",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1001,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "20",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 20 ",
+        "ok": true
+      },
+      {
+        "value": "20,1",
+        "ok": false
+      },
+      {
+        "value": "24",
+        "ok": false
+      },
+      {
+        "value": "16",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2702,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "16",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 16 ",
+        "ok": true
+      },
+      {
+        "value": "16,08",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      },
+      {
+        "value": "12,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2702,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "55",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 55 ",
+        "ok": true
+      },
+      {
+        "value": "55,275",
+        "ok": false
+      },
+      {
+        "value": "66",
+        "ok": false
+      },
+      {
+        "value": "44",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,4",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,4 ",
+        "ok": true
+      },
+      {
+        "value": "0,402",
+        "ok": false
+      },
+      {
+        "value": "0,48",
+        "ok": false
+      },
+      {
+        "value": "0,32",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "250",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 250 ",
+        "ok": true
+      },
+      {
+        "value": "251,25",
+        "ok": false
+      },
+      {
+        "value": "300",
+        "ok": false
+      },
+      {
+        "value": "200",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2703,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "20",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 20 ",
+        "ok": true
+      },
+      {
+        "value": "20,1",
+        "ok": false
+      },
+      {
+        "value": "24",
+        "ok": false
+      },
+      {
+        "value": "16",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2703,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "6",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 6 ",
+        "ok": true
+      },
+      {
+        "value": "6,03",
+        "ok": false
+      },
+      {
+        "value": "7,2",
+        "ok": false
+      },
+      {
+        "value": "4,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "32",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 32 ",
+        "ok": true
+      },
+      {
+        "value": "32,16",
+        "ok": false
+      },
+      {
+        "value": "38,4",
+        "ok": false
+      },
+      {
+        "value": "25,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "12",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 12 ",
+        "ok": true
+      },
+      {
+        "value": "12,06",
+        "ok": false
+      },
+      {
+        "value": "14,4",
+        "ok": false
+      },
+      {
+        "value": "9,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2704,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "6",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 6 ",
+        "ok": true
+      },
+      {
+        "value": "6,03",
+        "ok": false
+      },
+      {
+        "value": "7,2",
+        "ok": false
+      },
+      {
+        "value": "4,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2704,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "3",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 3 ",
+        "ok": true
+      },
+      {
+        "value": "3,015",
+        "ok": false
+      },
+      {
+        "value": "3,6",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,27",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,27 ",
+        "ok": true
+      },
+      {
+        "value": "0,2714",
+        "ok": false
+      },
+      {
+        "value": "0,324",
+        "ok": false
+      },
+      {
+        "value": "0,216",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1010,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,8",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,8 ",
+        "ok": true
+      },
+      {
+        "value": "0,804",
+        "ok": false
+      },
+      {
+        "value": "0,96",
+        "ok": false
+      },
+      {
+        "value": "0,64",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2705,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "124",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 124 ",
+        "ok": true
+      },
+      {
+        "value": "124,62",
+        "ok": false
+      },
+      {
+        "value": "148,8",
+        "ok": false
+      },
+      {
+        "value": "99,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2705,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "23",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 23 ",
+        "ok": true
+      },
+      {
+        "value": "23,115",
+        "ok": false
+      },
+      {
+        "value": "27,6",
+        "ok": false
+      },
+      {
+        "value": "18,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 522,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "24",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 24 ",
+        "ok": true
+      },
+      {
+        "value": "24,12",
+        "ok": false
+      },
+      {
+        "value": "28,8",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 522,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "12",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 12 ",
+        "ok": true
+      },
+      {
+        "value": "12,06",
+        "ok": false
+      },
+      {
+        "value": "14,4",
+        "ok": false
+      },
+      {
+        "value": "9,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2706,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "32",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 32 ",
+        "ok": true
+      },
+      {
+        "value": "32,16",
+        "ok": false
+      },
+      {
+        "value": "38,4",
+        "ok": false
+      },
+      {
+        "value": "25,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2706,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "11",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 11 ",
+        "ok": true
+      },
+      {
+        "value": "11,055",
+        "ok": false
+      },
+      {
+        "value": "13,2",
+        "ok": false
+      },
+      {
+        "value": "8,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "32",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 32 ",
+        "ok": true
+      },
+      {
+        "value": "32,16",
+        "ok": false
+      },
+      {
+        "value": "38,4",
+        "ok": false
+      },
+      {
+        "value": "25,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1013,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "31",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 31 ",
+        "ok": true
+      },
+      {
+        "value": "31,155",
+        "ok": false
+      },
+      {
+        "value": "37,2",
+        "ok": false
+      },
+      {
+        "value": "24,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2707,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "3",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 3 ",
+        "ok": true
+      },
+      {
+        "value": "3,015",
+        "ok": false
+      },
+      {
+        "value": "3,6",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2707,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,25 ",
+        "ok": true
+      },
+      {
+        "value": "0,2512",
+        "ok": false
+      },
+      {
+        "value": "0,3",
+        "ok": false
+      },
+      {
+        "value": "0,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 728,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "900",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 900 ",
+        "ok": true
+      },
+      {
+        "value": "904,5",
+        "ok": false
+      },
+      {
+        "value": "1080",
+        "ok": false
+      },
+      {
+        "value": "720",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 728,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,4",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,4 ",
+        "ok": true
+      },
+      {
+        "value": "0,402",
+        "ok": false
+      },
+      {
+        "value": "0,48",
+        "ok": false
+      },
+      {
+        "value": "0,32",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2708,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "240",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 240 ",
+        "ok": true
+      },
+      {
+        "value": "241,2",
+        "ok": false
+      },
+      {
+        "value": "288",
+        "ok": false
+      },
+      {
+        "value": "192",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2708,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "150",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 150 ",
+        "ok": true
+      },
+      {
+        "value": "150,75",
+        "ok": false
+      },
+      {
+        "value": "180",
+        "ok": false
+      },
+      {
+        "value": "120",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "1200",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 1200 ",
+        "ok": true
+      },
+      {
+        "value": "1206",
+        "ok": false
+      },
+      {
+        "value": "1440",
+        "ok": false
+      },
+      {
+        "value": "960",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2709,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2709,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 25 ",
+        "ok": true
+      },
+      {
+        "value": "25,125",
+        "ok": false
+      },
+      {
+        "value": "30",
+        "ok": false
+      },
+      {
+        "value": "20",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 936,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "24",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 24 ",
+        "ok": true
+      },
+      {
+        "value": "24,12",
+        "ok": false
+      },
+      {
+        "value": "28,8",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 936,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "124",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 124 ",
+        "ok": true
+      },
+      {
+        "value": "124,62",
+        "ok": false
+      },
+      {
+        "value": "148,8",
+        "ok": false
+      },
+      {
+        "value": "99,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2710,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "32",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 32 ",
+        "ok": true
+      },
+      {
+        "value": "32,16",
+        "ok": false
+      },
+      {
+        "value": "38,4",
+        "ok": false
+      },
+      {
+        "value": "25,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2710,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "23",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 23 ",
+        "ok": true
+      },
+      {
+        "value": "23,115",
+        "ok": false
+      },
+      {
+        "value": "27,6",
+        "ok": false
+      },
+      {
+        "value": "18,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1025,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "11",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 11 ",
+        "ok": true
+      },
+      {
+        "value": "11,055",
+        "ok": false
+      },
+      {
+        "value": "13,2",
+        "ok": false
+      },
+      {
+        "value": "8,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2711,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "1,6",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 1,6 ",
+        "ok": true
+      },
+      {
+        "value": "1,608",
+        "ok": false
+      },
+      {
+        "value": "1,92",
+        "ok": false
+      },
+      {
+        "value": "1,28",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2711,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "600",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 600 ",
+        "ok": true
+      },
+      {
+        "value": "603",
+        "ok": false
+      },
+      {
+        "value": "720",
+        "ok": false
+      },
+      {
+        "value": "480",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1101,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "120",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 120 ",
+        "ok": true
+      },
+      {
+        "value": "120,6",
+        "ok": false
+      },
+      {
+        "value": "144",
+        "ok": false
+      },
+      {
+        "value": "96",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1101,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,25 ",
+        "ok": true
+      },
+      {
+        "value": "0,2512",
+        "ok": false
+      },
+      {
+        "value": "0,3",
+        "ok": false
+      },
+      {
+        "value": "0,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1102,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "4500",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 4500 ",
+        "ok": true
+      },
+      {
+        "value": "4522,5",
+        "ok": false
+      },
+      {
+        "value": "5400",
+        "ok": false
+      },
+      {
+        "value": "3600",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1102,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2712,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2712,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,3",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,3 ",
+        "ok": true
+      },
+      {
+        "value": "0,3015",
+        "ok": false
+      },
+      {
+        "value": "0,36",
+        "ok": false
+      },
+      {
+        "value": "0,24",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,25 ",
+        "ok": true
+      },
+      {
+        "value": "0,2512",
+        "ok": false
+      },
+      {
+        "value": "0,3",
+        "ok": false
+      },
+      {
+        "value": "0,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1031,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "5",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 5 ",
+        "ok": true
+      },
+      {
+        "value": "5,025",
+        "ok": false
+      },
+      {
+        "value": "6",
+        "ok": false
+      },
+      {
+        "value": "4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2713,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "50",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 50 ",
+        "ok": true
+      },
+      {
+        "value": "50,25",
+        "ok": false
+      },
+      {
+        "value": "60",
+        "ok": false
+      },
+      {
+        "value": "40",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2713,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "23,3",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 23,3 ",
+        "ok": true
+      },
+      {
+        "value": "23,4165",
+        "ok": false
+      },
+      {
+        "value": "27,96",
+        "ok": false
+      },
+      {
+        "value": "18,64",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "2,25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2,25 ",
+        "ok": true
+      },
+      {
+        "value": "2,2612",
+        "ok": false
+      },
+      {
+        "value": "2,7",
+        "ok": false
+      },
+      {
+        "value": "1,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1032,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "1",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 1 ",
+        "ok": true
+      },
+      {
+        "value": "1,005",
+        "ok": false
+      },
+      {
+        "value": "1,2",
+        "ok": false
+      },
+      {
+        "value": "0,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2714,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "245",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 245 ",
+        "ok": true
+      },
+      {
+        "value": "246,225",
+        "ok": false
+      },
+      {
+        "value": "294",
+        "ok": false
+      },
+      {
+        "value": "196",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2714,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "235",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 235 ",
+        "ok": true
+      },
+      {
+        "value": "236,175",
+        "ok": false
+      },
+      {
+        "value": "282",
+        "ok": false
+      },
+      {
+        "value": "188",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1401,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "145",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 145 ",
+        "ok": true
+      },
+      {
+        "value": "145,725",
+        "ok": false
+      },
+      {
+        "value": "174",
+        "ok": false
+      },
+      {
+        "value": "116",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1401,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "134",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 134 ",
+        "ok": true
+      },
+      {
+        "value": "134,67",
+        "ok": false
+      },
+      {
+        "value": "160,8",
+        "ok": false
+      },
+      {
+        "value": "107,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1402,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "135",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 135 ",
+        "ok": true
+      },
+      {
+        "value": "135,675",
+        "ok": false
+      },
+      {
+        "value": "162",
+        "ok": false
+      },
+      {
+        "value": "108",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1402,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "24",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 24 ",
+        "ok": true
+      },
+      {
+        "value": "24,12",
+        "ok": false
+      },
+      {
+        "value": "28,8",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2715,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "31",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 31 ",
+        "ok": true
+      },
+      {
+        "value": "31,155",
+        "ok": false
+      },
+      {
+        "value": "37,2",
+        "ok": false
+      },
+      {
+        "value": "24,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2715,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "32",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 32 ",
+        "ok": true
+      },
+      {
+        "value": "32,16",
+        "ok": false
+      },
+      {
+        "value": "38,4",
+        "ok": false
+      },
+      {
+        "value": "25,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1040,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "23",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 23 ",
+        "ok": true
+      },
+      {
+        "value": "23,115",
+        "ok": false
+      },
+      {
+        "value": "27,6",
+        "ok": false
+      },
+      {
+        "value": "18,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2716,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,2 ",
+        "ok": true
+      },
+      {
+        "value": "0,201",
+        "ok": false
+      },
+      {
+        "value": "0,24",
+        "ok": false
+      },
+      {
+        "value": "0,16",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2716,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "29",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 29 ",
+        "ok": true
+      },
+      {
+        "value": "29,145",
+        "ok": true
+      },
+      {
+        "value": "34,8",
+        "ok": false
+      },
+      {
+        "value": "23,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "90",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 90 ",
+        "ok": true
+      },
+      {
+        "value": "90,45",
+        "ok": false
+      },
+      {
+        "value": "108",
+        "ok": false
+      },
+      {
+        "value": "72",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1041,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "38",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 38 ",
+        "ok": true
+      },
+      {
+        "value": "38,19",
+        "ok": false
+      },
+      {
+        "value": "45,6",
+        "ok": false
+      },
+      {
+        "value": "30,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2717,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "21",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 21 ",
+        "ok": true
+      },
+      {
+        "value": "21,105",
+        "ok": false
+      },
+      {
+        "value": "25,2",
+        "ok": false
+      },
+      {
+        "value": "16,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2717,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1042,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1042,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "31",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 31 ",
+        "ok": true
+      },
+      {
+        "value": "31,155",
+        "ok": false
+      },
+      {
+        "value": "37,2",
+        "ok": false
+      },
+      {
+        "value": "24,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2718,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "35",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 35 ",
+        "ok": true
+      },
+      {
+        "value": "35,175",
+        "ok": false
+      },
+      {
+        "value": "42",
+        "ok": false
+      },
+      {
+        "value": "28",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2718,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "235",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 235 ",
+        "ok": true
+      },
+      {
+        "value": "236,175",
+        "ok": false
+      },
+      {
+        "value": "282",
+        "ok": false
+      },
+      {
+        "value": "188",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1801,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "14",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 14 ",
+        "ok": true
+      },
+      {
+        "value": "14,07",
+        "ok": false
+      },
+      {
+        "value": "16,8",
+        "ok": false
+      },
+      {
+        "value": "11,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1801,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "35",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 35 ",
+        "ok": true
+      },
+      {
+        "value": "35,175",
+        "ok": false
+      },
+      {
+        "value": "42",
+        "ok": false
+      },
+      {
+        "value": "28",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2719,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,40,1",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,40,1 ",
+        "ok": true
+      },
+      {
+        "value": "1,04,0",
+        "ok": false
+      },
+      {
+        "value": "0.40,1",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": 2719,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "3,00,2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 3,00,2 ",
+        "ok": true
+      },
+      {
+        "value": "2,00,3",
+        "ok": false
+      },
+      {
+        "value": "3.00,2",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": 1901,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "2,70,1",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2,70,1 ",
+        "ok": true
+      },
+      {
+        "value": "1,07,2",
+        "ok": false
+      },
+      {
+        "value": "2.70,1",
+        "ok": true
+      }
+    ]
+  },
+  {
+    "id": 1901,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "202",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 202 ",
+        "ok": true
+      },
+      {
+        "value": "203,01",
+        "ok": false
+      },
+      {
+        "value": "242,4",
+        "ok": false
+      },
+      {
+        "value": "161,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2720,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "24",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 24 ",
+        "ok": true
+      },
+      {
+        "value": "24,12",
+        "ok": false
+      },
+      {
+        "value": "28,8",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2720,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "12",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 12 ",
+        "ok": true
+      },
+      {
+        "value": "12,06",
+        "ok": false
+      },
+      {
+        "value": "14,4",
+        "ok": false
+      },
+      {
+        "value": "9,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1051,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "13",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 13 ",
+        "ok": true
+      },
+      {
+        "value": "13,065",
+        "ok": false
+      },
+      {
+        "value": "15,6",
+        "ok": false
+      },
+      {
+        "value": "10,4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1051,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "45",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 45 ",
+        "ok": true
+      },
+      {
+        "value": "45,225",
+        "ok": false
+      },
+      {
+        "value": "54",
+        "ok": true
+      },
+      {
+        "value": "36",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2721,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "Показания вольтметра уменьшатся, а показания амперметра увеличатся.",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Показания вольтметра уменьшатся, а показания амперметра увеличатся. ",
+        "ok": true
+      },
+      {
+        "value": ".ястачилеву артемрепма яиназакоп а ,ясташьнему артемтьлов яиназакоП",
+        "ok": false
+      },
+      {
+        "value": "Показания вольтметра уменьшатся. а показания амперметра увеличатся.",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2721,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "Уменьшится в 1,5 раза.",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Уменьшится в 1,5 раза. ",
+        "ok": true
+      },
+      {
+        "value": ".азар 5,1 в ястишьнемУ",
+        "ok": false
+      },
+      {
+        "value": "Уменьшится в 1.5 раза.",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2171,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "построение",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " построение ",
+        "ok": true
+      },
+      {
+        "value": "еинеортсоп",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2171,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "Масса жидкости в сосуде будет уменьшаться.",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Масса жидкости в сосуде будет уменьшаться. ",
+        "ok": true
+      },
+      {
+        "value": ".ясьташьнему тедуб едусос в итсокдиж ассаМ",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2101,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "Большая индуктивность обмотки и быстрое убывание тока создают большую ЭДС самоиндукции и пробой воздуха (искру).",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Большая индуктивность обмотки и быстрое убывание тока создают большую ЭДС самоиндукции и пробой воздуха (искру). ",
+        "ok": true
+      },
+      {
+        "value": ".)уркси( ахудзов йоборп и иицкудниомас СДЭ юушьлоб тюадзос акот еинавыбу еортсыб и иктомбо ьтсонвиткудни яашьлоБ",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2101,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "Контур приближается к резонансу: собственная частота контура уменьшается и приближается к частоте источника.",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Контур приближается к резонансу: собственная частота контура уменьшается и приближается к частоте источника. ",
+        "ok": true
+      },
+      {
+        "value": ".акинчотси етотсач к ястеажилбирп и ястеашьнему арутнок атотсач яанневтсбос :уснанозер к ястеажилбирп рутноК",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2102,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "Параллельно сильнее греет № 2 (2,5 кВт); последовательно — № 1 (0,5 кВт).",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Параллельно сильнее греет № 2 (2,5 кВт); последовательно — № 1 (0,5 кВт). ",
+        "ok": true
+      },
+      {
+        "value": ".)тВк 5,0( 1 № — оньлетаводелсоп ;)тВк 5,2( 2 № теерг ееньлис оньлеллараП",
+        "ok": false
+      },
+      {
+        "value": "Параллельно сильнее греет № 2 (2.5 кВт); последовательно — № 1 (0,5 кВт).",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2102,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "Шарик будет совершать колебательное движение (подпрыгивать) между нижней и верхней пластинами.",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " Шарик будет совершать колебательное движение (подпрыгивать) между нижней и верхней пластинами. ",
+        "ok": true
+      },
+      {
+        "value": ".иманитсалп йенхрев и йенжин уджем )ьтавигырпдоп( еинеживд еоньлетабелок ьташревос тедуб кираШ",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2722,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "790",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 790 ",
+        "ok": true
+      },
+      {
+        "value": "793,95",
+        "ok": true
+      },
+      {
+        "value": "948",
+        "ok": false
+      },
+      {
+        "value": "632",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2722,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2272,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "87500",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 87500 ",
+        "ok": true
+      },
+      {
+        "value": "87937,5",
+        "ok": false
+      },
+      {
+        "value": "105000",
+        "ok": false
+      },
+      {
+        "value": "70000",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2272,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,3",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,3 ",
+        "ok": true
+      },
+      {
+        "value": "0,3015",
+        "ok": false
+      },
+      {
+        "value": "0,36",
+        "ok": false
+      },
+      {
+        "value": "0,24",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2723,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,25",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,25 ",
+        "ok": true
+      },
+      {
+        "value": "0,2512",
+        "ok": false
+      },
+      {
+        "value": "0,3",
+        "ok": false
+      },
+      {
+        "value": "0,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2723,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "4",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 4 ",
+        "ok": true
+      },
+      {
+        "value": "4,02",
+        "ok": true
+      },
+      {
+        "value": "4,8",
+        "ok": false
+      },
+      {
+        "value": "3,2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1062,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "1",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 1 ",
+        "ok": true
+      },
+      {
+        "value": "1,005",
+        "ok": false
+      },
+      {
+        "value": "1,2",
+        "ok": false
+      },
+      {
+        "value": "0,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1062,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": false
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2301,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,42",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,42 ",
+        "ok": true
+      },
+      {
+        "value": "0,4221",
+        "ok": true
+      },
+      {
+        "value": "0,504",
+        "ok": false
+      },
+      {
+        "value": "0,336",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2301,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "90",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 90 ",
+        "ok": true
+      },
+      {
+        "value": "90,45",
+        "ok": false
+      },
+      {
+        "value": "108",
+        "ok": false
+      },
+      {
+        "value": "72",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2302,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "307",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 307 ",
+        "ok": true
+      },
+      {
+        "value": "308,535",
+        "ok": false
+      },
+      {
+        "value": "368,4",
+        "ok": false
+      },
+      {
+        "value": "245,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2302,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "16",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 16 ",
+        "ok": true
+      },
+      {
+        "value": "16,08",
+        "ok": false
+      },
+      {
+        "value": "19,2",
+        "ok": false
+      },
+      {
+        "value": "12,8",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2724,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "60",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 60 ",
+        "ok": true
+      },
+      {
+        "value": "60,3",
+        "ok": false
+      },
+      {
+        "value": "72",
+        "ok": false
+      },
+      {
+        "value": "48",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2724,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "745",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 745 ",
+        "ok": true
+      },
+      {
+        "value": "748,725",
+        "ok": false
+      },
+      {
+        "value": "894",
+        "ok": false
+      },
+      {
+        "value": "596",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1063,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "67,5",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 67,5 ",
+        "ok": true
+      },
+      {
+        "value": "67,8375",
+        "ok": false
+      },
+      {
+        "value": "81",
+        "ok": false
+      },
+      {
+        "value": "54",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 1063,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "100",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 100 ",
+        "ok": true
+      },
+      {
+        "value": "100,5",
+        "ok": false
+      },
+      {
+        "value": "120",
+        "ok": false
+      },
+      {
+        "value": "80",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2725,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,1",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,1 ",
+        "ok": true
+      },
+      {
+        "value": "0,1005",
+        "ok": true
+      },
+      {
+        "value": "0,12",
+        "ok": false
+      },
+      {
+        "value": "0,08",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2725,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "12",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 12 ",
+        "ok": true
+      },
+      {
+        "value": "12,06",
+        "ok": false
+      },
+      {
+        "value": "14,4",
+        "ok": false
+      },
+      {
+        "value": "9,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2501,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2 ",
+        "ok": true
+      },
+      {
+        "value": "2,01",
+        "ok": true
+      },
+      {
+        "value": "2,4",
+        "ok": false
+      },
+      {
+        "value": "1,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2501,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,6",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,6 ",
+        "ok": true
+      },
+      {
+        "value": "0,603",
+        "ok": false
+      },
+      {
+        "value": "0,72",
+        "ok": false
+      },
+      {
+        "value": "0,48",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2726,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "2*g*tau/(sqrt(3)*sin(alpha))",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 2*g*tau/(sqrt(3)*sin(alpha)) ",
+        "ok": true
+      },
+      {
+        "value": "))ahpla(nis*)3(trqs(/uat*g*2",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 2726,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "900",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 900 ",
+        "ok": true
+      },
+      {
+        "value": "904,5",
+        "ok": false
+      },
+      {
+        "value": "1080",
+        "ok": false
+      },
+      {
+        "value": "720",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 27262,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "72",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 72 ",
+        "ok": true
+      },
+      {
+        "value": "72,36",
+        "ok": false
+      },
+      {
+        "value": "86,4",
+        "ok": false
+      },
+      {
+        "value": "57,6",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 27262,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "5",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 5 ",
+        "ok": true
+      },
+      {
+        "value": "5,025",
+        "ok": false
+      },
+      {
+        "value": "6",
+        "ok": false
+      },
+      {
+        "value": "4",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 27263,
+    "variant": "main",
+    "probes": [
+      {
+        "value": "0,2",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,2 ",
+        "ok": true
+      },
+      {
+        "value": "0,201",
+        "ok": false
+      },
+      {
+        "value": "0,24",
+        "ok": false
+      },
+      {
+        "value": "0,16",
+        "ok": false
+      }
+    ]
+  },
+  {
+    "id": 27263,
+    "variant": "twin",
+    "probes": [
+      {
+        "value": "0,15",
+        "ok": true
+      },
+      {
+        "value": "",
+        "ok": false
+      },
+      {
+        "value": "abc",
+        "ok": false
+      },
+      {
+        "value": "9999999",
+        "ok": false
+      },
+      {
+        "value": "0",
+        "ok": false
+      },
+      {
+        "value": " 0,15 ",
+        "ok": true
+      },
+      {
+        "value": "0,1507",
+        "ok": false
+      },
+      {
+        "value": "0,18",
+        "ok": false
+      },
+      {
+        "value": "0,12",
+        "ok": false
+      }
+    ]
+  }
+]

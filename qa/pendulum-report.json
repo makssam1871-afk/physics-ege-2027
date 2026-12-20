@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "version": "0.6.2",
+  "smallReleaseDegrees": 12,
+  "observedMin": -11.999298422330144,
+  "observedMax": 11.99996584442188,
+  "releaseFromRest": true,
+  "automaticRelease": true,
+  "catchNoJump": true,
+  "cancelNoLaunch": true,
+  "zeroStable": true,
+  "negativeRelease": true,
+  "pauseAndReset": true,
+  "navRetained": true,
+  "originalLabGoalsAndCheckpointsPreserved": true,
+  "labStagesSolved": 3,
+  "nativeAndroidRuntimeTested": false,
+  "errors": []
+}

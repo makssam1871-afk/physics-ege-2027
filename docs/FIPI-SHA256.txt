@@ -1,0 +1,5 @@
+ac9bcf8d54e2511e495ee33932acfecaf9bf9e04cdbe4c16e2258693838b31fc  source-data/official-fipi-2025/ФИ-11 ЕГЭ 2025 ДЕМО.pdf
+107198157f9f9f60c6950d4b225bd5b8a7c056b113283e4d3e6c875f900a8963  source-data/official-fipi-2025/ФИ-11 ЕГЭ 2025 СПЕЦ.pdf
+da995a3746be2332430c3997a821304f07b75ae1f7d3194b2b3561590af8b064  source-data/official-fipi-2027/codifier.pdf
+34f98584c0f88f521884ecda2b2497de39a74968d6518c350db814e3edcda27a  source-data/official-fipi-2027/demo.pdf
+d78bb98bbd291f50589e190843d2b2a0470ae1dacdafea84a988b0220d2f7a2a  source-data/official-fipi-2027/spec.pdf

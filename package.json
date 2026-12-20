@@ -1,0 +1,23 @@
+{
+  "name": "physics-offline-practicum",
+  "version": "2027.2.2",
+  "private": true,
+  "scripts": {
+    "build": "node build-web.cjs",
+    "preview": "python3 -m http.server 8765 --directory web",
+    "qa": "node qa.cjs",
+    "qa:answers": "node qa-answers.mjs",
+    "build:apk": "bash build-apk.sh"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "esbuild": "0.25.0",
+    "katex": "^0.16.21",
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "type": "module"
+}

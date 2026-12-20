@@ -1,0 +1,217 @@
+{
+  "passed": true,
+  "version": "0.6.2",
+  "part2_total": 15,
+  "inline_svg_pairs": 8,
+  "legacy_pngs": 0,
+  "tasks": {
+    "1061": {
+      "task_number": 21,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 22,
+        "text_preview": "ℰ, r К Л₁ R Л₂ L",
+        "bytes": 3206
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 22,
+        "text_preview": "ℰ, r К Л₁ R Л₂ L",
+        "bytes": 3206
+      },
+      "status": "PASS"
+    },
+    "2171": {
+      "task_number": 21,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 40,
+        "text_preview": "p n 0 1 2 3 Рис. 1 V p 0 1 Рис. 2",
+        "bytes": 4601
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 40,
+        "text_preview": "p n 0 1 2 3 Рис. 1 V p 0 1 Рис. 2",
+        "bytes": 4594
+      },
+      "status": "PASS"
+    },
+    "2272": {
+      "task_number": 22,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 21,
+        "text_preview": "2 4 6 600 1200 1800 t, мин x, м 0",
+        "bytes": 3476
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 21,
+        "text_preview": "2 4 6 600 1200 1800 t, мин x, м 0",
+        "bytes": 3476
+      },
+      "status": "PASS"
+    },
+    "1062": {
+      "task_number": 23,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 11,
+        "text_preview": "C l υ ×× ××× ××× ×× × B",
+        "bytes": 2414
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 11,
+        "text_preview": "C l υ ×× ××× ××× ×× × B",
+        "bytes": 2414
+      },
+      "status": "PASS"
+    },
+    "2479": {
+      "task_number": 24,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 20,
+        "text_preview": "100 200 300 10 20 30 p, кПа V, л 0 1 2 3",
+        "bytes": 3153
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 20,
+        "text_preview": "150 300 450 5 10 15 p, кПа V, л 0 1 2 3",
+        "bytes": 3163
+      },
+      "status": "PASS"
+    },
+    "2581": {
+      "task_number": 25,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 8,
+        "text_preview": "+++++ −−−−− e⁻ υ₀ l",
+        "bytes": 1992
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 8,
+        "text_preview": "+++++ −−−−− e⁻ υ₀ l",
+        "bytes": 1992
+      },
+      "status": "PASS"
+    },
+    "1054": {
+      "task_number": 26,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 13,
+        "text_preview": "α m₁ m₂ g",
+        "bytes": 2311
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 13,
+        "text_preview": "α m₁ m₂ g",
+        "bytes": 2311
+      },
+      "status": "PASS"
+    },
+    "1065": {
+      "task_number": 26,
+      "main": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 11,
+        "text_preview": "M m",
+        "bytes": 1782
+      },
+      "twin": {
+        "viewBox": [
+          0.0,
+          0.0,
+          540.0,
+          260.0
+        ],
+        "primitives": 11,
+        "text_preview": "M m",
+        "bytes": 1782
+      },
+      "status": "PASS"
+    }
+  }
+}

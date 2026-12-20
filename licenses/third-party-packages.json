@@ -1,0 +1,91 @@
+[
+  {
+    "name": "entities",
+    "version": "8.1.0",
+    "license": "BSD-2-Clause",
+    "files": [
+      "entities-LICENSE"
+    ]
+  },
+  {
+    "name": "katex",
+    "version": "0.16.47",
+    "license": "MIT",
+    "files": [
+      "katex-LICENSE"
+    ]
+  },
+  {
+    "name": "linkify-it",
+    "version": "6.1.0",
+    "license": "MIT",
+    "files": [
+      "linkify-it-LICENSE"
+    ]
+  },
+  {
+    "name": "markdown-it",
+    "version": "15.0.3",
+    "license": "MIT",
+    "files": [
+      "markdown-it-LICENSE"
+    ]
+  },
+  {
+    "name": "mdurl",
+    "version": "2.1.0",
+    "license": "MIT",
+    "files": [
+      "mdurl-LICENSE"
+    ]
+  },
+  {
+    "name": "playwright",
+    "version": "1.63.0",
+    "license": "Apache-2.0",
+    "files": [
+      "playwright-LICENSE",
+      "playwright-NOTICE"
+    ]
+  },
+  {
+    "name": "punycode.js",
+    "version": "2.3.1",
+    "license": "MIT",
+    "files": [
+      "punycode.js-LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "files": [
+      "react-LICENSE"
+    ]
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "files": [
+      "react-dom-LICENSE"
+    ]
+  },
+  {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "files": [
+      "scheduler-LICENSE"
+    ]
+  },
+  {
+    "name": "uc.micro",
+    "version": "3.0.0",
+    "license": "MIT",
+    "files": [
+      "uc.micro-LICENSE.txt"
+    ]
+  }
+]

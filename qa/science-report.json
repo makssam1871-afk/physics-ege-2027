@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "answerProbes": 1044,
+  "finalAnswers": 118,
+  "steps": 242,
+  "models": 21,
+  "roundSolutions": 63,
+  "migration": true,
+  "invariants": [
+    "vector norm",
+    "LC total energy",
+    "pendulum energy and velocity",
+    "mechanical energy including losses",
+    "ideal gas equation",
+    "first law",
+    "thin lens and singular focus",
+    "Lorentz orthogonality",
+    "photoelectric threshold",
+    "static field zero induction"
+  ]
+}

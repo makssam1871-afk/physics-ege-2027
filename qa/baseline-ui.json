@@ -1,0 +1,102 @@
+{
+  "at": "2026-12-12T21:17:31.422Z",
+  "chromium": "/usr/bin/chromium",
+  "results": [
+    {
+      "suite": "qa.cjs",
+      "ok": true,
+      "ms": 31148,
+      "tail": "QA PASS {\"questions\":85,\"steps\":332,\"labs\":28,\"captures\":49,\"rounds\":84}"
+    },
+    {
+      "suite": "qa-exam.cjs",
+      "ok": true,
+      "ms": 3594,
+      "tail": "QA EXAM PASS {\"part1\":27,\"primary\":27,\"test\":68,\"after\":29}"
+    },
+    {
+      "suite": "qa-storage.cjs",
+      "ok": true,
+      "ms": 1569,
+      "tail": "QA STORAGE PASS {\"sections\":12,\"noteEditWrote\":[\"notes\"],\"bytes\":38,\"total\":47479}"
+    },
+    {
+      "suite": "qa-part2-selfcheck.cjs",
+      "ok": true,
+      "ms": 3671,
+      "tail": "QA PART2 SELFCHECK PASS {\"wizards\":3,\"manual\":3,\"part2\":{\"21\":3,\"22\":1,\"23\":2,\"24\":1,\"25\":3,\"26\":1},\"test\":43}"
+    },
+    {
+      "suite": "qa-generated.cjs",
+      "ok": true,
+      "ms": 5440,
+      "tail": "QA GENERATED PASS {\"lines\":15}"
+    },
+    {
+      "suite": "qa-controls.cjs",
+      "ok": true,
+      "ms": 3114,
+      "tail": "CONTROLS QA PASS"
+    },
+    {
+      "suite": "qa-edges.cjs",
+      "ok": true,
+      "ms": 7882,
+      "tail": "EDGES PASS 61"
+    },
+    {
+      "suite": "qa-review.cjs",
+      "ok": true,
+      "ms": 1937,
+      "tail": "SELF REVIEW PASS"
+    },
+    {
+      "suite": "qa-redesign.cjs",
+      "ok": true,
+      "ms": 14343,
+      "tail": "REDESIGN QA PASS"
+    },
+    {
+      "suite": "qa-drag.cjs",
+      "ok": false,
+      "ms": 16232,
+      "tail": "AssertionError [ERR_ASSERTION]: Small moves lost\n    at /work/physics-ege-2025/qa-drag.cjs:141:3"
+    },
+    {
+      "suite": "qa-math.cjs",
+      "ok": false,
+      "ms": 16007,
+      "tail": "AssertionError [ERR_ASSERTION]: Long formula should scroll\n    at /work/physics-ege-2025/qa-math.cjs:192:5"
+    },
+    {
+      "suite": "qa-illustrations.cjs",
+      "ok": false,
+      "ms": 1080,
+      "tail": "AssertionError [ERR_ASSERTION]: 2011.svg active\n    at /work/physics-ege-2025/qa-illustrations.cjs:7:166 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: 0,\n  expected: 1,\n  operator: '==',\n  diff: 'simple'\n}"
+    },
+    {
+      "suite": "qa-restored-solutions.cjs",
+      "ok": false,
+      "ms": 1190,
+      "tail": "TypeError: Cannot read properties of undefined (reading 'walkthrough')\n    at /work/physics-ege-2025/qa-restored-solutions.cjs:10:78"
+    },
+    {
+      "suite": "qa-live.cjs",
+      "ok": false,
+      "ms": 16000,
+      "tail": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'walkthrough')\n    at eval (eval at evaluate (:370:30), <anonymous>:3:14)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /work/physics-ege-2025/qa-live.cjs:162:30"
+    },
+    {
+      "suite": "qa-pendulum.cjs",
+      "ok": false,
+      "ms": 3374,
+      "tail": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(!(await playing()))\n\n    at /work/physics-ege-2025/qa-pendulum.cjs:121:3 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}"
+    },
+    {
+      "suite": "qa-v3.cjs",
+      "ok": false,
+      "ms": 79626,
+      "tail": "AssertionError [ERR_ASSERTION]: '0' != '0'\n    at /work/physics-ege-2025/qa-v3.cjs:127:10"
+    }
+  ]
+}

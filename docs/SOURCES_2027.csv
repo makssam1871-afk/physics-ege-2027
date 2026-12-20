@@ -1,0 +1,119 @@
+﻿ID;Вариант;Линия КИМ;В плане 2027;Тип источника;ID источника / Страница PDF;URL источника;Ответ;Проверено
+2701;основное;1;да;fipi_demo_2027;demo.pdf, с. 6 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;-5;2026-12-18
+2701;аналог;1;да;sdamgia;ID 111;https://phys-ege.sdamgia.ru/problem?id=111;8;2026-12-18
+1001;основное;1;да;fipi_demo_2025;demo.pdf, с. 6 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;150;2026-12-18
+1001;аналог;1;да;sdamgia;ID 113;https://phys-ege.sdamgia.ru/problem?id=113;20;2026-12-18
+2702;основное;2;да;fipi_demo_2027;demo.pdf, с. 6 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;16;2026-12-18
+2702;аналог;2;да;sdamgia;ID 3469;https://phys-ege.sdamgia.ru/problem?id=3469;55;2026-12-18
+207;основное;2;да;fipi_demo_2025;demo.pdf, с. 6 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;0,4;2026-12-18
+207;аналог;2;да;sdamgia;ID 10935;https://phys-ege.sdamgia.ru/problem?id=10935;250;2026-12-18
+2703;основное;3;да;fipi_demo_2027;demo.pdf, с. 6 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;20;2026-12-18
+2703;аналог;3;да;sdamgia;ID 410;https://phys-ege.sdamgia.ru/problem?id=410;6;2026-12-18
+312;основное;3;да;fipi_demo_2025;demo.pdf, с. 7 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;32;2026-12-18
+312;аналог;3;да;sdamgia;ID 415;https://phys-ege.sdamgia.ru/problem?id=415;12;2026-12-18
+2704;основное;4;да;fipi_demo_2027;demo.pdf, с. 7 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;6;2026-12-18
+2704;аналог;4;да;sdamgia;ID 7345;https://phys-ege.sdamgia.ru/problem?id=7345;3;2026-12-18
+1010;основное;4;да;fipi_demo_2025;demo.pdf, с. 7 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;0,27;2026-12-18
+1010;аналог;4;да;sdamgia;ID 7692;https://phys-ege.sdamgia.ru/problem?id=7692;0,8;2026-12-18
+2705;основное;5;да;fipi_demo_2027;demo.pdf, с. 7 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;124;2026-12-18
+2705;аналог;5;да;sdamgia;ID 28110;https://phys-ege.sdamgia.ru/problem?id=28110;23;2026-12-18
+522;основное;5;да;fipi_demo_2025;demo.pdf, с. 7 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;24;2026-12-18
+522;аналог;5;да;sdamgia;ID 7869;https://phys-ege.sdamgia.ru/problem?id=7869;12;2026-12-18
+2706;основное;6;да;fipi_demo_2027;demo.pdf, с. 7 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;32;2026-12-18
+2706;аналог;6;да;sdamgia;ID 6725;https://phys-ege.sdamgia.ru/problem?id=6725;11;2026-12-18
+1013;основное;6;да;fipi_demo_2025;demo.pdf, с. 8 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;32;2026-12-18
+1013;аналог;6;да;sdamgia;ID 7177;https://phys-ege.sdamgia.ru/problem?id=7177;31;2026-12-18
+2707;основное;7;да;fipi_demo_2027;demo.pdf, с. 8 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;3;2026-12-18
+2707;аналог;7;да;sdamgia;ID 803;https://phys-ege.sdamgia.ru/problem?id=803;0,25;2026-12-18
+728;основное;7;да;fipi_demo_2025;demo.pdf, с. 8 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;900;2026-12-18
+728;аналог;7;да;sdamgia;ID 804;https://phys-ege.sdamgia.ru/problem?id=804;0,4;2026-12-18
+2708;основное;8;да;fipi_demo_2027;demo.pdf, с. 8 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;240;2026-12-18
+2708;аналог;8;да;sdamgia;ID 19661;https://phys-ege.sdamgia.ru/problem?id=19661;2;2026-12-18
+1022;основное;8;да;fipi_demo_2025;demo.pdf, с. 9 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;150;2026-12-18
+1022;аналог;8;да;sdamgia;ID 19790;https://phys-ege.sdamgia.ru/problem?id=19790;1200;2026-12-18
+2709;основное;9;да;fipi_demo_2027;demo.pdf, с. 8 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;13;2026-12-18
+2709;аналог;9;да;sdamgia;ID 11934;https://phys-ege.sdamgia.ru/problem?id=11934;25;2026-12-18
+936;основное;9;да;fipi_demo_2025;demo.pdf, с. 9 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;24;2026-12-18
+936;аналог;9;да;sdamgia;ID 19728;https://phys-ege.sdamgia.ru/problem?id=19728;124;2026-12-18
+2710;основное;10;да;fipi_demo_2027;demo.pdf, с. 9 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;32;2026-12-18
+2710;аналог;10;да;sdamgia;ID 6730;https://phys-ege.sdamgia.ru/problem?id=6730;13;2026-12-18
+1025;основное;10;да;fipi_demo_2025;demo.pdf, с. 10 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;23;2026-12-18
+1025;аналог;10;да;sdamgia;ID 8862;https://phys-ege.sdamgia.ru/problem?id=8862;11;2026-12-18
+2711;основное;11;да;fipi_demo_2027;demo.pdf, с. 9 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;1,6;2026-12-18
+2711;аналог;11;да;sdamgia;ID 3227;https://phys-ege.sdamgia.ru/problem?id=3227;600;2026-12-18
+1101;основное;11;да;sdamgia;ID 3228;https://phys-ege.sdamgia.ru/problem?id=3228;120;2026-12-18
+1101;аналог;11;да;sdamgia;ID 4420;https://phys-ege.sdamgia.ru/problem?id=4420;0,25;2026-12-18
+1102;основное;11;да;sdamgia;ID 8864;https://phys-ege.sdamgia.ru/problem?id=8864;4500;2026-12-18
+1102;аналог;11;да;sdamgia;ID 9288;https://phys-ege.sdamgia.ru/problem?id=9288;2;2026-12-18
+2712;основное;12;да;fipi_demo_2027;demo.pdf, с. 10 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;2;2026-12-18
+2712;аналог;12;да;sdamgia;ID 1529;https://phys-ege.sdamgia.ru/problem?id=1529;0,3;2026-12-18
+1031;основное;12;да;fipi_demo_2025;demo.pdf, с. 10–11 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;0,25;2026-12-18
+1031;аналог;12;да;sdamgia;ID 3533;https://phys-ege.sdamgia.ru/problem?id=3533;5;2026-12-18
+2713;основное;13;да;fipi_demo_2027;demo.pdf, с. 10 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;50;2026-12-18
+2713;аналог;13;да;sdamgia;ID 3489;https://phys-ege.sdamgia.ru/problem?id=3489;23,3;2026-12-18
+1032;основное;13;да;fipi_demo_2025;demo.pdf, с. 11 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;2,25;2026-12-18
+1032;аналог;13;да;sdamgia;ID 23238;https://phys-ege.sdamgia.ru/problem?id=23238;1;2026-12-18
+2714;основное;14;да;fipi_demo_2027;demo.pdf, с. 10 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;245;2026-12-18
+2714;аналог;14;да;sdamgia;ID 8947;https://phys-ege.sdamgia.ru/problem?id=8947;235;2026-12-18
+1401;основное;14;да;sdamgia;ID 9091;https://phys-ege.sdamgia.ru/problem?id=9091;145;2026-12-18
+1401;аналог;14;да;sdamgia;ID 10225;https://phys-ege.sdamgia.ru/problem?id=10225;134;2026-12-18
+1402;основное;14;да;sdamgia;ID 10646;https://phys-ege.sdamgia.ru/problem?id=10646;135;2026-12-18
+1402;аналог;14;да;sdamgia;ID 31889;https://phys-ege.sdamgia.ru/problem?id=31889;24;2026-12-18
+2715;основное;15;да;fipi_demo_2027;demo.pdf, с. 11 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;31;2026-12-18
+2715;аналог;15;да;sdamgia;ID 6497;https://phys-ege.sdamgia.ru/problem?id=6497;13;2026-12-18
+1040;основное;15;да;fipi_demo_2025;demo.pdf, с. 12 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;32;2026-12-18
+1040;аналог;15;да;sdamgia;ID 7705;https://phys-ege.sdamgia.ru/problem?id=7705;23;2026-12-18
+2716;основное;16;да;fipi_demo_2027;demo.pdf, с. 11 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;0,2;2026-12-18
+2716;аналог;16;да;sdamgia;ID 2109;https://phys-ege.sdamgia.ru/problem?id=2109;29;2026-12-18
+1041;основное;16;да;fipi_demo_2025;demo.pdf, с. 12 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;90;2026-12-18
+1041;аналог;16;да;sdamgia;ID 2124;https://phys-ege.sdamgia.ru/problem?id=2124;38;2026-12-18
+2717;основное;17;да;fipi_demo_2027;demo.pdf, с. 12 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;21;2026-12-18
+2717;аналог;17;да;sdamgia;ID 6502;https://phys-ege.sdamgia.ru/problem?id=6502;13;2026-12-18
+1042;основное;17;да;fipi_demo_2025;demo.pdf, с. 12 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;13;2026-12-18
+1042;аналог;17;да;sdamgia;ID 6774;https://phys-ege.sdamgia.ru/problem?id=6774;31;2026-12-18
+2718;основное;18;да;fipi_demo_2027;demo.pdf, с. 12 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;35;2026-12-18
+2718;аналог;18;да;sdamgia;ID 25518;https://phys-ege.sdamgia.ru/problem?id=25518;235;2026-12-18
+1801;основное;18;да;sdamgia;ID 25519;https://phys-ege.sdamgia.ru/problem?id=25519;14;2026-12-18
+1801;аналог;18;да;sdamgia;ID 25520;https://phys-ege.sdamgia.ru/problem?id=25520;35;2026-12-18
+2719;основное;19;да;fipi_demo_2027;demo.pdf, с. 13 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;0,40,1;2026-12-18
+2719;аналог;19;да;sdamgia;ID 10231;https://phys-ege.sdamgia.ru/problem?id=10231;3,00,2;2026-12-18
+1901;основное;19;да;sdamgia;ID 12871;https://phys-ege.sdamgia.ru/problem?id=12871;2,70,1;2026-12-18
+1901;аналог;19;да;sdamgia;ID 24111;https://phys-ege.sdamgia.ru/problem?id=24111;202;2026-12-18
+2720;основное;20;да;fipi_demo_2027;demo.pdf, с. 14 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;24;2026-12-18
+2720;аналог;20;да;sdamgia;ID 9323;https://phys-ege.sdamgia.ru/problem?id=9323;12;2026-12-18
+1051;основное;20;да;fipi_demo_2025;demo.pdf, с. 14 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;13;2026-12-18
+1051;аналог;20;да;sdamgia;ID 9750;https://phys-ege.sdamgia.ru/problem?id=9750;45;2026-12-18
+2721;основное;21;да;fipi_demo_2027;demo.pdf, с. 15 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;Показания вольтметра уменьшатся, а показания амперметра увеличатся.;2026-12-18
+2721;аналог;21;да;sdamgia;ID 41576;https://phys-ege.sdamgia.ru/problem?id=41576;Уменьшится в 1,5 раза.;2026-12-18
+2171;основное;21;нет (архив 2025);fipi_demo_2025;demo.pdf, с. 15 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;построение;2026-12-18
+2171;аналог;21;нет (архив 2025);sdamgia;ID 2922;https://phys-ege.sdamgia.ru/problem?id=2922;Масса жидкости в сосуде будет уменьшаться.;2026-12-18
+2101;основное;21;да;sdamgia;ID 11285;https://phys-ege.sdamgia.ru/problem?id=11285;Большая индуктивность обмотки и быстрое убывание тока создают большую ЭДС самоиндукции и пробой воздуха (искру).;2026-12-18
+2101;аналог;21;да;sdamgia;ID 4508;https://phys-ege.sdamgia.ru/problem?id=4508;Контур приближается к резонансу: собственная частота контура уменьшается и приближается к частоте источника.;2026-12-18
+2102;основное;21;да;sdamgia;ID 31943;https://phys-ege.sdamgia.ru/problem?id=31943;"Параллельно сильнее греет № 2 (2,5 кВт); последовательно — № 1 (0,5 кВт).";2026-12-18
+2102;аналог;21;да;sdamgia;ID 29731;https://phys-ege.sdamgia.ru/problem?id=29731;Шарик будет совершать колебательное движение (подпрыгивать) между нижней и верхней пластинами.;2026-12-18
+2722;основное;22;да;fipi_demo_2027;demo.pdf, с. 15 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;790;2026-12-18
+2722;аналог;22;да;sdamgia;ID 735;https://phys-ege.sdamgia.ru/problem?id=735;2;2026-12-18
+2272;основное;22;да;fipi_demo_2025;demo.pdf, с. 15 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;87500;2026-12-18
+2272;аналог;22;да;sdamgia;ID 3259;https://phys-ege.sdamgia.ru/problem?id=3259;0,3;2026-12-18
+2723;основное;23;да;fipi_demo_2027;demo.pdf, с. 16 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;0,25;2026-12-18
+2723;аналог;23;да;sdamgia;ID 1237;https://phys-ege.sdamgia.ru/problem?id=1237;4;2026-12-18
+1062;основное;23;нет (архив 2025);fipi_demo_2025;demo.pdf, с. 16 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;1;2026-12-18
+1062;аналог;23;нет (архив 2025);sdamgia;ID 1904;https://phys-ege.sdamgia.ru/problem?id=1904;2;2026-12-18
+2301;основное;23;да;sdamgia;ID 3263;https://phys-ege.sdamgia.ru/problem?id=3263;0,42;2026-12-18
+2301;аналог;23;да;sdamgia;ID 3265;https://phys-ege.sdamgia.ru/problem?id=3265;90;2026-12-18
+2302;основное;23;да;sdamgia;ID 3266;https://phys-ege.sdamgia.ru/problem?id=3266;307;2026-12-18
+2302;аналог;23;да;sdamgia;ID 3291;https://phys-ege.sdamgia.ru/problem?id=3291;16;2026-12-18
+2724;основное;24;да;fipi_demo_2027;demo.pdf, с. 16 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;60;2026-12-18
+2724;аналог;24;да;sdamgia;ID 2978;https://phys-ege.sdamgia.ru/problem?id=2978;745;2026-12-18
+1063;основное;24;да;fipi_demo_2025;demo.pdf, с. 16 / 40;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2025/fi_11_2025.zip;67,5;2026-12-18
+1063;аналог;24;да;sdamgia;ID 2982;https://phys-ege.sdamgia.ru/problem?id=2982;100;2026-12-18
+2725;основное;25;да;fipi_demo_2027;demo.pdf, с. 16 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;0,1;2026-12-18
+2725;аналог;25;да;sdamgia;ID 3004;https://phys-ege.sdamgia.ru/problem?id=3004;12;2026-12-18
+2501;основное;25;да;sdamgia;ID 6219;https://phys-ege.sdamgia.ru/problem?id=6219;2;2026-12-18
+2501;аналог;25;да;sdamgia;ID 7303;https://phys-ege.sdamgia.ru/problem?id=7303;0,6;2026-12-18
+2726;основное;26;да;fipi_demo_2027;demo.pdf, с. 17 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;2*g*tau/(sqrt(3)*sin(alpha));2026-12-18
+2726;аналог;26;да;sdamgia;ID 2942;https://phys-ege.sdamgia.ru/problem?id=2942;900;2026-12-18
+27262;основное;26;да;fipi_demo_2027;demo.pdf, с. 34 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;72;2026-12-18
+27262;аналог;26;да;sdamgia;ID 25695;https://phys-ege.sdamgia.ru/problem?id=25695;5;2026-12-18
+27263;основное;26;да;fipi_demo_2027;demo.pdf, с. 38 / 42;https://doc.fipi.ru/ege/demoversii-specifikacii-kodifikatory/2027/fi_11_2027.zip;0,2;2026-12-18
+27263;аналог;26;да;sdamgia;ID 25699;https://phys-ege.sdamgia.ru/problem?id=25699;0,15;2026-12-18

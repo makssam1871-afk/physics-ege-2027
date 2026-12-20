@@ -1,0 +1,27 @@
+[
+  {
+    "package": "platforms;android-35",
+    "url": "https://dl.google.com/android/repository/platform-35-ext15_r01.zip",
+    "size": "64492044"
+  },
+  {
+    "package": "platforms;android-35",
+    "url": "https://dl.google.com/android/repository/platform-35-ext14_r01.zip",
+    "size": "64330898"
+  },
+  {
+    "package": "platforms;android-35",
+    "url": "https://dl.google.com/android/repository/platform-35_r02.zip",
+    "size": "64273788"
+  },
+  {
+    "package": "build-tools;35.0.0",
+    "url": "https://dl.google.com/android/repository/build-tools_r35_linux.zip",
+    "size": "61958799"
+  },
+  {
+    "package": "platform-tools",
+    "url": "https://dl.google.com/android/repository/platform-tools_r37.0.1-linux.zip",
+    "size": "9054187"
+  }
+]

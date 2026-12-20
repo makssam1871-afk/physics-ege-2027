@@ -1,0 +1,120 @@
+{
+  "subject": {
+    "id": 1,
+    "slug": "phys-ege",
+    "name": "Физика"
+  },
+  "sections": [
+    {
+      "key": "mechanics",
+      "title": "Механика",
+      "topics": [
+        {
+          "key": "kinematics",
+          "title": "Кинематика",
+          "total": 23
+        },
+        {
+          "key": "dynamics",
+          "title": "Динамика",
+          "total": 4
+        },
+        {
+          "key": "statics",
+          "title": "Статика",
+          "total": 5
+        },
+        {
+          "key": "conservation_laws_mechanics",
+          "title": "Законы сохранения",
+          "total": 3
+        },
+        {
+          "key": "mechanical_oscillations_waves",
+          "title": "Колебания и волны",
+          "total": 1
+        }
+      ]
+    },
+    {
+      "key": "molecular",
+      "title": "Молекулярная физика",
+      "topics": [
+        {
+          "key": "molecular_physics",
+          "title": "Молекулярная физика",
+          "total": 7
+        },
+        {
+          "key": "thermodynamics",
+          "title": "Термодинамика",
+          "total": 7
+        }
+      ]
+    },
+    {
+      "key": "electro",
+      "title": "Электродинамика",
+      "topics": [
+        {
+          "key": "electric_field",
+          "title": "Электрическое поле",
+          "total": 0
+        },
+        {
+          "key": "direct_current_laws",
+          "title": "Законы постоянного тока",
+          "total": 0
+        },
+        {
+          "key": "magnetic_field",
+          "title": "Магнитное поле",
+          "total": 7
+        },
+        {
+          "key": "electromagnetic_induction",
+          "title": "Электромагнитная индукция",
+          "total": 0
+        },
+        {
+          "key": "electromagnetic_oscillations_waves",
+          "title": "Электромагн. колебания и волны",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "key": "optics",
+      "title": "Оптика",
+      "topics": [
+        {
+          "key": "optics",
+          "title": "Оптика",
+          "total": 2
+        }
+      ]
+    },
+    {
+      "key": "quantum",
+      "title": "Квантовая физика",
+      "topics": [
+        {
+          "key": "quantum_nuclear_physics",
+          "title": "Квантовая и ядерная физика",
+          "total": 0
+        }
+      ]
+    },
+    {
+      "key": "mixed",
+      "title": "Сборные задачи",
+      "topics": [
+        {
+          "key": "phys_mix_topics",
+          "title": "Задачи на смешанные темы",
+          "total": 0
+        }
+      ]
+    }
+  ]
+}

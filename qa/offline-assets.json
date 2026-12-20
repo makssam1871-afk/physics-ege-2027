@@ -1,0 +1,70 @@
+{
+  "measure": [
+    {
+      "route": "#home",
+      "heading": "СУББОТА, 12 ДЕКАБРЯ\nПрактика\nв твоём темпе.\n\nР",
+      "width": 360,
+      "total": 8,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#q/10401/twin/practice",
+      "heading": "К заданиям\nЭлектромагнитная индукция, колебани",
+      "width": 360,
+      "total": 14,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#q/1057/twin/guided",
+      "heading": "К заданиям\nМКТ и термодинамика: выбор · Термод",
+      "width": 360,
+      "total": 17,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#lab/lc-circuit",
+      "heading": "В лабораторию\nЛАБОРАТОРНАЯ ПРАКТИКА\nОбмен энер",
+      "width": 360,
+      "total": 5,
+      "under44": 0,
+      "under24": 0,
+      "pausedPhase": "0.125"
+    },
+    {
+      "route": "#lab/buoyancy-bench",
+      "heading": "В лабораторию\nЛАБОРАТОРНАЯ ПРАКТИКА\nПлавучесть",
+      "width": 360,
+      "total": 3,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#lab/pendulum-bench",
+      "heading": "В лабораторию\nЛАБОРАТОРНАЯ ПРАКТИКА\nМатематиче",
+      "width": 360,
+      "total": 3,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#recipes",
+      "heading": "СПРАВОЧНИК\nКоротко о главном.\n\nФормулы и приём",
+      "width": 360,
+      "total": 38,
+      "under44": 0,
+      "under24": 0
+    },
+    {
+      "route": "#exam",
+      "heading": "ПРОБНЫЙ ВАРИАНТ\n26 заданий на время\n\nКак на ЕГ",
+      "width": 360,
+      "total": 2,
+      "under44": 0,
+      "under24": 0
+    }
+  ],
+  "fail": []
+}
